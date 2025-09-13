@@ -114,7 +114,7 @@ const LoginForm: React.FC = () => {
                         <span className="text-3xl text-white">🤖</span>
                     </div>
                     <h1 className="text-3xl font-bold bg-gradient-to-r from-slate-800 to-slate-600 bg-clip-text text-transparent mb-2">
-                        Picking Automatizado
+                        Bienvenido a Picking Automatizado
                     </h1>
                     <p className="text-slate-600">Inicia sesión para acceder al sistema</p>
                 </div>
